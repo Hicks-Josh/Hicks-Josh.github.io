@@ -3,18 +3,18 @@
     {
       "name": "Path of Exile 2",
       "link": "https://steamcommunity.com/app/2694490",
-      "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_184x69.jpg?t=1797984923",
-      "logoSmall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_184x69.jpg?t=1797984923",
-      "hoursOnRecord": "492"
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_184x69.jpg?t=1797984923",
+      "logoSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2694490/1045360d7ccbcaf236ca2e662786ec537f4b965f/capsule_184x69.jpg?t=1797984923",
+      "hoursOnRecord": "493"
     },
     {
       "name": "Warframe",
       "link": "https://steamcommunity.com/app/230410",
-      "logo": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/40ee36cd6314c7e810bf211722a8486f959a6705/capsule_184x69.jpg?t=1796961151",
-      "logoSmall": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/230410/40ee36cd6314c7e810bf211722a8486f959a6705/capsule_184x69.jpg?t=1796961151",
+      "logo": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/40ee36cd6314c7e810bf211722a8486f959a6705/capsule_184x69.jpg?t=1796961151",
+      "logoSmall": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/230410/40ee36cd6314c7e810bf211722a8486f959a6705/capsule_184x69.jpg?t=1796961151",
       "hoursOnRecord": "3,895"
     },
     {}
   ],
-  "profilePicture": "https://avatars.akamai.steamstatic.com/2992ae1bbb54aa960ffdaa0890f7f12a4532a43f_full.jpg"
+  "profilePicture": "https://avatars.fastly.steamstatic.com/2992ae1bbb54aa960ffdaa0890f7f12a4532a43f_full.jpg"
 }
